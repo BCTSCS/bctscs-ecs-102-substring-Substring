@@ -1,3 +1,4 @@
+package Blog_Course_Product_PLayer;
 public  class BlogRunner {
     public static void main(String[] args) {
   
@@ -8,7 +9,7 @@ public  class BlogRunner {
        * ✅ Call the getYear() method and print the result.
        * -----------------------------------------------------------------------------
        */
-      System.out.println( spacePost.getYear());
+      System.out.println(spacePost.getYear());
   
       
       

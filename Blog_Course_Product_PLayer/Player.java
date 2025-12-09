@@ -1,3 +1,4 @@
+package Blog_Course_Product_PLayer;
 /*
  * Represents a player
  */
@@ -28,9 +29,9 @@ public class Player {
        * the instance variable record.
        * -----------------------------------------------------------------------------
        */
+      int dash = record.indexOf("-");
+      return record.substring(dash+1); 
       
-      
-      return "";
     }
     
   }

@@ -1,3 +1,4 @@
+package Blog_Course_Product_PLayer;
 public class ProductRunner {
     public static void main(String[] args) {
   
@@ -8,8 +9,6 @@ public class ProductRunner {
        * ✅ Call the getPrice() method and print the result.
        * -----------------------------------------------------------------------------
        */
-       System.out.println(  computer.getPrice() );
-       
-      
+       System.out.println(computer.getPrice());
     }
   }
